@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project 3 - Interactive Web Elements</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <h1>Interactive Web Elements</h1>
+    <button id="themeBtn" class="js-theme-toggle">🌙 Dark Mode</button>
+  </header>
+
+  <main class="container">
+
+    <!-- Section 1: Counter -->
+    <section class="card">
+      <h2>Click Counter</h2>
+      <p>You clicked the button <span id="countDisplay">0</span> times.</p>
+      <div class="btn-row">
+        <button class="js-increment btn">+1</button>
+        <button class="js-decrement btn">-1</button>
+        <button class="js-reset btn btn-secondary">Reset</button>
+      </div>
+    </section>
+
+    <!-- Section 2: FAQ Accordion -->
+    <section class="card">
+      <h2>FAQ</h2>
+
+      <div class="faq-item">
+        <button class="js-faq-toggle faq-question">
+          What is the DOM? <span class="arrow">▼</span>
+        </button>
+        <div class="faq-answer">
+          <p>The DOM (Document Object Model) is how the browser represents your HTML page as a tree of objects, so JavaScript can read and change it.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="js-faq-toggle faq-question">
+          Why avoid innerHTML for user data? <span class="arrow">▼</span>
+        </button>
+        <div class="faq-answer">
+          <p>Because it can let attackers inject scripts into your page (XSS). textContent is the safer option for inserting plain text.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="js-faq-toggle faq-question">
+          What does addEventListener do? <span class="arrow">▼</span>
+        </button>
+        <div class="faq-answer">
+          <p>It tells an element to "listen" for something, like a click, and run a function whenever that happens.</p>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- Section 3: To-do list (dynamic content) -->
+    <section class="card">
+      <h2>Mini To-Do List</h2>
+      <div class="todo-input-row">
+        <input type="text" id="todoInput" placeholder="Add a new task..." />
+        <button class="js-add-todo btn">Add</button>
+      </div>
+      <ul id="todoList" class="todo-list"></ul>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>Built for Task 3 - Interactive Web Elements</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
